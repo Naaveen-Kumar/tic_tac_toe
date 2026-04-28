@@ -6,7 +6,7 @@ def display_board(board):
     #initialize values
     horizontal_spacer="-----------------"
 
-    print('\n'*100)
+    print('\n'*100) #clear_output()
     print(' ',board[1],' | ',board[2],' | ',board[3])
     print(horizontal_spacer)
     print(' ',board[4],' | ',board[5],' | ',board[6])
