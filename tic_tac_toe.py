@@ -154,9 +154,10 @@ while True:
                 game_on=False
             else:
                 #swap players
-                temp=current_player
-                current_player=next_player
-                next_player=temp
+                #temp=current_player
+                #current_player=next_player
+                #next_player=temp
+                current_player, next_player = next_player, current_player
             
         else:
             display_board(game_board)
